@@ -1,0 +1,10 @@
+openai
+pinecone-client
+python-dotenv
+fastapi
+uvicorn
+openai
+pinecone-client
+python-dotenv
+fastapi
+uvicorn
