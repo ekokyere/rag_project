@@ -8,3 +8,9 @@ pinecone-client
 python-dotenv
 fastapi
 uvicorn
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pypdf2
+python-docx
